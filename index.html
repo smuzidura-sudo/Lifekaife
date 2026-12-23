@@ -94,7 +94,8 @@ document.getElementById('tab-comfort').addEventListener('click', function() {
 document.getElementById('share-btn').addEventListener('click', function() {
   playClickSound();
   const botLink = 'https://' + 't.me/' + 'Varyalife333_bot';
-  const text = 'Нашел гениальную инструкцию для жизни, потыкай:';
+  const channelLink = 'https://' + 't.me/' + 'okey_333';
+  const text = 'Больше: ' + channelLink;
   const shareUrl = 'https://' + 't.me/share/url?url=' + encodeURIComponent(botLink) + '&text=' + encodeURIComponent(text);
   if (tg && tg.openTelegramLink) {
     tg.openTelegramLink(shareUrl);
